@@ -54,6 +54,9 @@ user-guide-description: Learn about Adobe Journey Optimizer B2B Edition and how 
        + [External nodes](./journeys/external-nodes.md)
     + [Journey details](./journeys/journey-details.md)
 + Journey content {#journey-content}
+    + Channel marketing management {#channel-marketing}
+       + [Consent overview](./content/channels-consent-preferences.md)
+       + [Email opt-out alignment](./content/opt-out-alignment.md)
     + [SMS channel](./content/sms-authoring.md)
     + [WhatsApp channel](./content/whatsapp-authoring.md)
     + Email channel {#email-channel}
@@ -71,7 +74,6 @@ user-guide-description: Learn about Adobe Journey Optimizer B2B Edition and how 
       + [Web experience design](./content/web-experience-design.md)
       + [Single-page applications](./content/web-single-page-applications.md)
     + [Custom personalization tokens](./content/personalization-my-tokens.md)
-    + [Consent preferences](./content/channels-consent-preferences.md)
 + Audiences {#audiences}
     + [Experience Platform audiences](./audiences/account-audience-overview.md)
     + [Target external audiences](./audiences/target-external-audience.md)
