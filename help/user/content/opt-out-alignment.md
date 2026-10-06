@@ -47,7 +47,7 @@ If you also use a production [!DNL Marketo Engage] instance, you can keep email 
 
 The following diagram shows how opt-outs move between these systems for each alignment option described later on this page.
 
-![Three options align email consent across journey emails, [!DNL Marketo Engage], and [!DNL Experience Platform].](./assets/opt-out-alignment-overview.svg){width="800"}
+![Three options align email consent across journey emails, [!DNL Marketo Engage], and [!DNL Experience Platform].](./assets/opt-out-alignment-overview.svg){width="800" zoomable="yes"}
 
 ## How consent is stored {#align-consent-storage}
 
@@ -91,7 +91,7 @@ The following options cover both directions of synchronization. Options 1 and 2 
 
 A [!DNL Journey Optimizer B2B Edition] person journey listens for the unsubscribe event and calls a [!DNL Marketo Engage] campaign directly. This option is the fastest, and it provides near real-time suppression. The change returns to [!DNL Experience Platform] through the existing [!DNL Marketo Engage] source connection.
 
-![A person journey requests a [!DNL Marketo Engage] campaign to record an email unsubscribe and sync consent.](./assets/opt-out-option-1-journey-action.svg){width="800"}
+![A person journey requests a [!DNL Marketo Engage] campaign to record an email unsubscribe and sync consent.](./assets/opt-out-option-1-journey-action.svg){width="800" zoomable="yes"}
 
 **Data flow:**
 
@@ -120,7 +120,7 @@ The unsubscribe also reaches [!DNL Experience Platform] directly through the bac
 
 [!DNL Experience Platform] builds an audience from the unsubscribe event and activates it to [!DNL Marketo Engage]. The logic lives in [!DNL Experience Platform]. A time-based criterion is required to support opt-in.
 
-![[!DNL Experience Platform] activates an unsubscribe audience to [!DNL Marketo Engage], where a campaign records opt-outs.](./assets/opt-out-option-2-audience-activation.svg){width="800"}
+![[!DNL Experience Platform] activates an unsubscribe audience to [!DNL Marketo Engage], where a campaign records opt-outs.](./assets/opt-out-option-2-audience-activation.svg){width="800" zoomable="yes"}
 
 **Data flow:**
 
@@ -150,7 +150,7 @@ The unsubscribe also reaches [!DNL Experience Platform] directly through the bac
 
 Instead of using a [!DNL Journey Optimizer B2B Edition] unsubscribe page, use the [!DNL Marketo Engage] unsubscribe page in your production instance. Because [!DNL Experience Platform] is the primary data source for [!DNL Journey Optimizer B2B Edition], a [!DNL Marketo Engage] unsubscribe flows into [!DNL Experience Platform] through the source connection and is enforced in [!DNL Journey Optimizer B2B Edition].
 
-![[!DNL Marketo Engage] unsubscribes update [!DNL Experience Platform] profiles to suppress journey emails.](./assets/opt-out-option-3-marketo-unsubscribe-page.svg){width="800"}
+![[!DNL Marketo Engage] unsubscribes update [!DNL Experience Platform] profiles to suppress journey emails.](./assets/opt-out-option-3-marketo-unsubscribe-page.svg){width="800" zoomable="yes"}
 
 **Data flow:**
 
@@ -177,7 +177,7 @@ Instead of using a [!DNL Journey Optimizer B2B Edition] unsubscribe page, use th
 
 Keep opt-in on the [!DNL Marketo Engage] route. Re-consent originates in [!DNL Marketo Engage] and flows through the same source connection path as Option 3, rather than through a separate preference center built in [!DNL Journey Optimizer B2B Edition].
 
-![[!DNL Marketo Engage] opt-ins update [!DNL Experience Platform] profiles to restore eligibility for journey emails.](./assets/opt-in-marketo-route.svg){width="650"}
+![[!DNL Marketo Engage] opt-ins update [!DNL Experience Platform] profiles to restore eligibility for journey emails.](./assets/opt-in-marketo-route.svg){width="700" zoomable="yes"}
 
 1. A person opts back in through a [!DNL Marketo Engage] web form, or a sales representative updates the record in the CRM.
 1. The [!DNL Marketo Engage] source connection updates the [!DNL Experience Platform] profile to opted in.
