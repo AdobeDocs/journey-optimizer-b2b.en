@@ -106,7 +106,7 @@ To engage with the data, use the _More_ ( **...** ) menu at the top-right of eac
 
 For a circle chart, choose **[!UICONTROL Drill through]** for an in-depth analysis of individual group engagement data.
 
-The global filters (data range and attributes) applied to the dashboard are carried over. Click the _Filter_ ( ![Filter icon](../assets/do-not-localize/icon-filter.svg) ) icon at the top left to [change the attribute filters](#filter-data) for the drill-through view. Use the date range selector at the top right to [change the date range](#date-range-filter) for the drill-through view.
+The global filters (date range and attributes) applied to the dashboard are carried over. Click the _Filter_ ( ![Filter icon](../assets/do-not-localize/icon-filter.svg) ) icon at the top left to [change the attribute filters](#filter-data) for the drill-through view. Use the date range selector at the top right to [change the date range](#date-range-filter) for the drill-through view.
 
 ![Drill through to access the graph data](./assets/engagement-buying-groups-drill-through.png){width="700" zoomable="yes"}
 
