@@ -58,7 +58,7 @@ Click the _Filter_ ( ![Filter icon](../assets/do-not-localize/icon-filter.svg) )
 
 ![Filter the displayed data by attributes](./assets/web-engagement-dashboard-filters-dialog.png){width="500"}
 
-Select as many values for each attribute that you want to use to filter the data and click **[!UICONTROL Apply]**.
+Select as many values for each attribute as you want to use to filter the data and click **[!UICONTROL Apply]**.
 
 ## [!UICONTROL Top page views] {#top-page-views}
 
@@ -67,7 +67,7 @@ Select as many values for each attribute that you want to use to filter the data
 >title="Top page views"
 >abstract="The most frequently viewed pages on your website, helping you identify which content drives the most traffic."
 
-This table displays the top 10 most viewed web pages, helping you identify which content resonates most with visitors. The data includes:
+This table displays the top 10 most viewed web pages, helping you identify which content is most popular with visitors. The data includes:
 
 | Column | Description |
 | ------ | ----------- |

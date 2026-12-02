@@ -94,11 +94,11 @@ Click the _Filter_ ( ![Filter icon](../assets/do-not-localize/icon-filter.svg) )
 
 ![Filter the displayed data by attributes](./assets/engagement-dashboard-filters.png){width="500"}
 
-Select as many values for each attribute that you want to use to filter the data and click **[!UICONTROL Apply]**.
+Select as many values for each attribute as you want to use to filter the data and click **[!UICONTROL Apply]**.
 
 ## Engage with the data {#engage-with-data}
 
-To engage with the data, use the **...** menu at the top-right of each chart.
+To engage with the data, use the _More_ ( **...** ) menu at the top-right of each chart.
 
 ![Engagement dashboard data - action menu](assets/engagement-action-menu.png){width="300"}
 
@@ -106,7 +106,7 @@ To engage with the data, use the **...** menu at the top-right of each chart.
 
 For a circle chart, choose **[!UICONTROL Drill through]** for an in-depth analysis of individual group engagement data.
 
-The global filters (data range and attributes) are applied to the dashboard are carried over. Click the _Filter_ ( ![Filter icon](../assets/do-not-localize/icon-filter.svg) ) icon at the top left to [change the attribute filters](#filter-data) for the drill-through view. Use the date range selector at the top right to [change the date range](#date-range-filter) for the drill-through view.
+The global filters (data range and attributes) applied to the dashboard are carried over. Click the _Filter_ ( ![Filter icon](../assets/do-not-localize/icon-filter.svg) ) icon at the top left to [change the attribute filters](#filter-data) for the drill-through view. Use the date range selector at the top right to [change the date range](#date-range-filter) for the drill-through view.
 
 ![Drill through to access the graph data](./assets/engagement-buying-groups-drill-through.png){width="700" zoomable="yes"}
 
@@ -114,7 +114,7 @@ The global filters (data range and attributes) are applied to the dashboard are 
 | ---------------------- | --------------------------- | -------------------- |
 | <li>Account name <li>Status <li>People engaged (number)<li>Engagement activities (number) <li>Last Engagement (date) | <li>Buying group <li>Account <li>Solution interest <li>Status <li>Engagement activities (number) | <li>Name <li>Status <li>Email (address) <li>Engagement activities (number) <li>Last engagement (date) |
 
-You can click the **...** menu icon at the top-righ and choose **[!UICONTROL View more]** to [view extended data and insights](#view-more).
+You can click the _More_ menu icon ( **...** ) at the top-right and choose **[!UICONTROL View more]** to [view extended data and insights](#view-more).
 
 ### View more {#view-more}
 
