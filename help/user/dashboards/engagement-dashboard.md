@@ -1,6 +1,6 @@
 ---
 title: Engagement Overview Dashboard
-description: Monitor real-time engagement metrics for accounts, buying groups, and people with interactive charts and trend analysis in Journey Optimizer B2B Edition.
+description: Understand how activity and filters determine engaged and not engaged counts for accounts, buying groups, and people in the Engagement Overview dashboard.
 feature: Dashboards, Engagement
 role: User
 exl-id: 46363ed8-755a-4368-b53c-0b3629b64934
@@ -33,7 +33,7 @@ topic_v2:
 ---
 # Engagement Overview dashboard
 
-This dashboard provides a comprehensive view of engagement and showcases real-time metrics of account and individual interactions through snapshot donut charts and trend-revealing line charts over time. It helps you monitor and strategize your engagement efforts effectively.
+Use the Engagement Overview dashboard in [!DNL Adobe Journey Optimizer B2B Edition] to monitor engagement across accounts, buying groups, and people. Donut charts summarize engagement status, and line charts show changes over time.
 
 To access the _Engagement dashboard_, select the **[!UICONTROL Dashboard]** item in the left navigation. Then select the **[!UICONTROL Engagement]** tab at the top of the page.
 
@@ -41,23 +41,38 @@ To access the _Engagement dashboard_, select the **[!UICONTROL Dashboard]** item
 
 ![Engagement dashboard](./assets/engagement-dashboard.png){width="800" zoomable="yes"}
 
-## Engagement by accounts / buying group / people 
+## Dashboard population rules {#dashboard-population}
 
-The circle charts divide accounts, buying groups, or people into engaged and non-engaged categories. The central figure displays the total count within each category, providing an at-a-glance understanding of overall engagement.
+The dashboard counts distinct accounts, buying groups, and people with activity matching the selected date range and attribute filters. Counts exclude deleted records and require the relevant active relationships.
+
+The matching records are classified as follows:
+
+* **[!UICONTROL Engaged]**: Records with at least one qualifying inbound engagement activity during the selected reporting period.
+* **[!UICONTROL Not engaged]**: Records with matching activity but no qualifying inbound engagement activity during that period.
+
+The [!UICONTROL Not engaged] count does not include every inactive record in your database. A record must have activity matching the selected date range and filters to appear in either category.
+
+These classifications are separate from [engagement scores](../buying-groups/engagement-scores.md), which use weighted activities and roles to calculate numerical scores. The dashboard uses qualifying activity during the reporting period, not a numerical score threshold.
+
+Unlike the [Web engagement dashboard](./web-engagement-dashboard.md), which counts page views, this dashboard counts distinct records with matching activity. The two dashboards measure different aspects of engagement, so their totals are not directly comparable.
+
+## Engagement by accounts / buying group / people {#engagement-accounts-buying-groups-people}
+
+The circle charts divide matching accounts, buying groups, or people into [!UICONTROL Engaged] and [!UICONTROL Not engaged] categories. The central figure displays the total count of matching records for that chart.
 
 ![Engagement by accounts and by people](assets/engagement-accounts.png){width="500"}
 
-## Accounts / buying groups / people engaged over time 
+## Accounts / buying groups / people engaged over time {#engagement-over-time}
 
-These line charts display the engagement levels of accounts or people over time. With distinct lines for 'Engaged' and 'Not Engaged,' visualized alongside a time-stamped horizontal axis, you can pinpoint trends and patterns. You can hover over a line to reveal precise metrics for any given date.
+These line charts display counts of matching accounts, buying groups, or people over time. Separate lines show [!UICONTROL Engaged] and [!UICONTROL Not engaged] records. Hover over a line to view the count for a given date.
 
 ![Engagement by accounts and by people over time](assets/engagement-accounts-over-time.png){width="500"}
 
-## Filter the data
+## Filter the data {#filter-data}
 
 You can filter the displayed data by date range and attributes.
 
-### Date range filter
+### Date range filter {#date-range-filter}
 
 Use the _[!UICONTROL Date range filter]_ at the top right to filter the data according to the date range.
 
@@ -67,7 +82,7 @@ For the **[!UICONTROL Custom]** range, click the _Calendar_  ( ![Calendar icon](
 
 ![Filter the displayed data by attributes](./assets/engagement-date-filter-custom.png){width="380"}
 
-### Attribute filter
+### Attribute filter {#attribute-filter}
 
 Click the _Filter_ ( ![Filter icon](../assets/do-not-localize/icon-filter.svg) ) icon at the top left to filter the displayed data using any of these attributes:
 
@@ -79,19 +94,19 @@ Click the _Filter_ ( ![Filter icon](../assets/do-not-localize/icon-filter.svg) )
 
 ![Filter the displayed data by attributes](./assets/engagement-dashboard-filters.png){width="500"}
 
-Select as many values for each attribute that you want to use to filter the data and click **[!UICONTROL Apply]**.
+Select as many values for each attribute as you want to use to filter the data and click **[!UICONTROL Apply]**.
 
-## Engage with the data
+## Engage with the data {#engage-with-data}
 
-To engage with the data, use the **...** menu at the top-right of each chart.
+To engage with the data, use the _More_ ( **...** ) menu at the top-right of each chart.
 
 ![Engagement dashboard data - action menu](assets/engagement-action-menu.png){width="300"}
 
-### Drill through
+### Drill through {#drill-through}
 
 For a circle chart, choose **[!UICONTROL Drill through]** for an in-depth analysis of individual group engagement data.
 
-The global filters (data range and attributes) are applied to the dashboard are carried over. Click the _Filter_ ( ![Filter icon](../assets/do-not-localize/icon-filter.svg) ) icon at the top left to [change the attribute filters](#filter-the-data) for the drill-through view. Use the date range selector at the top right to [change the date range](#date-range-filter) for the drill-through view.
+The global filters (date range and attributes) applied to the dashboard are carried over. Click the _Filter_ ( ![Filter icon](../assets/do-not-localize/icon-filter.svg) ) icon at the top left to [change the attribute filters](#filter-data) for the drill-through view. Use the date range selector at the top right to [change the date range](#date-range-filter) for the drill-through view.
 
 ![Drill through to access the graph data](./assets/engagement-buying-groups-drill-through.png){width="700" zoomable="yes"}
 
@@ -99,9 +114,9 @@ The global filters (data range and attributes) are applied to the dashboard are 
 | ---------------------- | --------------------------- | -------------------- |
 | <li>Account name <li>Status <li>People engaged (number)<li>Engagement activities (number) <li>Last Engagement (date) | <li>Buying group <li>Account <li>Solution interest <li>Status <li>Engagement activities (number) | <li>Name <li>Status <li>Email (address) <li>Engagement activities (number) <li>Last engagement (date) |
 
-You can click the **...** menu icon at the top-righ and choose **[!UICONTROL View more]** to [view extended data and insights](#view-more).
+You can click the _More_ menu icon ( **...** ) at the top-right and choose **[!UICONTROL View more]** to [view extended data and insights](#view-more).
 
-### View more
+### View more {#view-more}
 
 Choose **[!UICONTROL View more]** for extended data and insights.
 
