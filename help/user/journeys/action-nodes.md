@@ -4,6 +4,7 @@ description: Configure action nodes for account and people actions - send emails
 feature: Account Journeys
 role: User
 exl-id: 167cb627-96ee-42a8-8657-bb8040bb4bfe
+autotag-review: '2026-04-29T23:21:59.633Z'
 product_v2:
   - id: aacce07f-424e-489e-8d02-a4fb2f4211bd
     internal-label: Journey Optimizer B2B Edition
@@ -13,6 +14,8 @@ feature_v2:
 subfeature_v2:
   - id: af7eab5e-3580-4254-9f56-3c20b4f6ef42
     internal-label: Journey Actions
+  - id: c31bc6c7-76bc-467b-80c0-7315a4e3f6be
+    internal-label: Account Journeys
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -22,7 +25,6 @@ level_v2:
 topic_v2:
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-autotag-review: '2026-04-29T23:21:59.633Z'
 ---
 # Take an action
 
@@ -73,7 +75,7 @@ In an account journey, use an action on accounts when you want to apply a change
 
 ### Activate to or deactivate from a destination {#activate-deactivate-destination}
 
-Use the _Activate to destination_ action to activate accounts to Experience Platform destinations directly from your journey. This action enables you to push qualified accounts (based on buying group filters, engagement scores, and other criteria) into matched audiences on supported destinations. 
+Use the _Activate to destination_ action to activate accounts to Experience Platform destinations directly from your journey. This action enables you to push qualified accounts (based on buying group filters, engagement scores, and other criteria) into matched audiences on supported destinations.
 
 You can pair this action with the _Deactivate from destination_ action later in the same journey to stop targeting accounts after they convert or no longer qualify.
 
@@ -123,10 +125,13 @@ In an account or person journey, use an action on people when you want to apply 
 | ------- | ------ | ------------ | ----------- |
 | [Journey Optimizer B2B](#journey-optimizer-b2b-actions) | [!UICONTROL Add Person to (other) journey] | <li>Account journey (Action on People) <li>Person journey| <li>Select live Person Journey |
 | | [!UICONTROL Add to external customer audience] | <li>Account journey <li>Person journey | <li>Select external customer audience |
+| | [!UICONTROL Add to People List] | <li>Account journey (Action on People) <li>Person journey | <li>Select static people list |
 | | [!UICONTROL Assign to Buying Group] | <li>Account journey | <li>Select solution interest <li>Select role |
 | | [!UICONTROL Person Interesting Moment] | <li>Account journey <li>Person journey | <li>Type <li>Description |
 | | [!UICONTROL Personalize web experience] (Beta) | <li>Account journey | <li>Create/edit web experience |
 | | [!UICONTROL Remove from Buying Group] | <li>Account journey | <li>Select solution interest |
+| | [!UICONTROL Remove from People List] | <li>Account journey (Action on People) <li>Person journey | <li>Select static people list |
+| | [!UICONTROL Remove Person from Journey] | <li>Person journey | <li>Select Person Journey |
 | | [!UICONTROL Send email] | <li>Account journey <li>Person journey | <li>Create email <li>Send-time optimization (optional, person journey only) |
 | | [!UICONTROL Send SMS] | <li>Account journey | <li>Create SMS |
 | | [!UICONTROL Send WhatsApp] | <li>Account journey | <li>Create WhatsApp message |
@@ -210,6 +215,16 @@ _To use an existing audience:_
 
 +++
 
++++[!UICONTROL Add to People List]
+
+Use this action to add people to a static [people list](../audiences/people-lists.md). When a person reaches the action node, the system adds them as a member of the selected list. If the person is already a member, the action is ignored.
+
+Click **[!UICONTROL Select]** to choose a static people list, or click **[!UICONTROL Create]** to create a new static people list. For more information, see [Use people lists in journeys](../audiences/people-lists-journeys.md).
+
+![Take an action - Add to People List](./assets/node-action-add-to-people-list.png){width="300"}
+
++++
+
 +++[!UICONTROL Assign to Buying Group]
 
 Use this action to add people profiles to a [buying group](../buying-groups/buying-groups-overview.md) based on a selected solution interest and role.
@@ -239,6 +254,16 @@ Use this action to [create personalized experiences](../content/web-experiences.
 Use this action to remove people profiles from a [buying group](../buying-groups/buying-groups-overview.md) based on a selected solution interest.
 
 ![Take an action - Remove from Buying Group](./assets/node-action-remove-from-buying-group.png){width="300"}
+
++++
+
++++[!UICONTROL Remove from People List]
+
+Use this action to remove people from a static [people list](../audiences/people-lists.md). When a person reaches the action node, the system removes them from the selected list. If the person is not a member, the action is ignored.
+
+Click **[!UICONTROL Select]** to choose the static people list. For more information, see [Use people lists in journeys](../audiences/people-lists-journeys.md).
+
+![Take an action - Remove from People List](./assets/node-action-remove-from-people-list.png){width="300"}
 
 +++
 

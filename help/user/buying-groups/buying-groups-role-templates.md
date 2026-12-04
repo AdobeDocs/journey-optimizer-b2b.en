@@ -27,9 +27,9 @@ In a B2B market, multiple individuals usually make buying decisions. Those indiv
 
 >[!BEGINSHADEBOX]
 
-## Audience Agent B2B
+## Audience skills
 
-[Audience Agent B2B](../agents/audience-agent-b2b.md) can generate a buying group roles template from first-party intent detection and persona mapping. In the guided flow, you can identify personas linked to a product, review AI-recommended role-to-persona mappings, and refine the template with natural language before you publish it.
+Use [audience skills for B2B accounts and people](../agents/audience-skills-b2b.md) to generate a buying group role template from first-party intent detection and persona mapping. In the guided flow, you can identify personas linked to a product, review AI-recommended role-to-persona mappings, and refine the template with natural language before you publish it.
 
 **Prompts to try:**
 
@@ -37,7 +37,7 @@ In a B2B market, multiple individuals usually make buying decisions. Those indiv
 * Add `<role>` mapped to `<persona>`
 * Remove `<role>` / `<persona>`
 
-![Audience Agent B2B creating a buying group roles template](./assets/buying-group-roles-agent-create.png){width="800" zoomable="yes"}
+![Buying group role template generated with audience skills.](./assets/buying-group-roles-agent-create.png){width="800" zoomable="yes"}
 
 >[!ENDSHADEBOX]
 
@@ -98,8 +98,8 @@ Each role that you define for the template uses a set of filters, or _conditions
 | ---- | --------- |
 | [!UICONTROL Person attributes] | Attributes from the [person profile](../admin/field-mapping.md#xdm-business-person-attributes), including: <li>City <li>Country <li>Email address <li>Email invalid <li>Email suspended <li>First name <li>Inferred state region <li>Job title <li>Last name <li>Mobile phone number <li>Person engagement score <li>Phone number <li>Postal code <li>State |
 | [!UICONTROL Custom Objects] > Has `<custom object>` | [!BADGE Beta]{type=Informative tooltip="Beta feature"} The account or person does or does not have relational schema records. It can also be evaluated against any of the selected custom object criteria, as configured in the [XDM relational schemas](../admin/xdm-field-management.md#relational-schemas). |
-| Special filters | <li>Member of list (deprecated) <li>Member of program (deprecated) |
 | Intent data | <li>Category intent <li>Product intent <li>Keyword intent <br/>(see [_Intent data_](../admin/intent-data.md)) |
+| Special filters | <li>[!UICONTROL Has Account Relationship] <li>[!UICONTROL Member of Buying Group] <li>[!UICONTROL Member of list] (deprecated) <li>[!UICONTROL Member of Profile Audience] <li>[!UICONTROL Person Member of People Dynamic List] <li>[!UICONTROL Person Member of People Static List] |
 
 #### Define role properties
 

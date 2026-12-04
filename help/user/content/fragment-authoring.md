@@ -12,6 +12,8 @@ product_v2:
 feature_v2:
   - id: e666e996-b2cf-4c45-8fc2-1c625212abab
     internal-label: Content management
+  - id: d61088ff-4bd9-5d5c-a987-455c8e1943f8
+    internal-label: Content Design Tools
 subfeature_v2:
   - id: e1663313-7961-4100-bea9-fa9f4edf8493
     internal-label: Fragments
@@ -31,7 +33,11 @@ topic_v2:
 ---
 # Fragment authoring
 
-After you [create a fragment](./fragments.md#create-fragments), use the visual design space to author the structure and content components in your fragment.
+After you [create a fragment](./fragments.md#create-fragments), use the visual design space to define the layout and content for your fragment.
+
+## Add modules
+
+{{$include /help/_includes/content-design-modules.md}}
 
 ## Add structure and content {#design-fragment}
 

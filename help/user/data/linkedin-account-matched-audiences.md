@@ -4,6 +4,8 @@ description: Learn how to connect a LinkedIn account and activate a dataflow for
 feature: Integrations, Audiences, Buying Groups
 role: User, Admin
 exl-id: d2303529-16c4-4b0b-b8c8-404dff8ec63d
+autotag-review: 2026-03-30T22:49:08.608Z
+TQID: 'https://experienceleague.adobe.com/rFBH54jR-xCWenpoD13UzmONLdKn9WLdtNdTCtgQNbQ'
 product_v2:
   - id: aacce07f-424e-489e-8d02-a4fb2f4211bd
     internal-label: Journey Optimizer B2B Edition
@@ -14,6 +16,8 @@ feature_v2:
     internal-label: Audiences
   - id: c8f3fb27-3167-48ac-a66a-fa4bc3f58dda
     internal-label: Integrations
+  - id: afadf741-c5fe-42cd-8013-23bb6ff2d1bc
+    internal-label: Buying Groups
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -25,12 +29,10 @@ level_v2:
 topic_v2:
   - id: cad51180-f8ce-4cb7-aefc-437847b5d6d6
     internal-label: Cross channel delivery
-autotag-review: 2026-03-30T22:49:08.608Z
-TQID: https://experienceleague.adobe.com/rFBH54jR-xCWenpoD13UzmONLdKn9WLdtNdTCtgQNbQ
 ---
 # LinkedIn Account Matched audiences
 
-[!DNL Journey Optimizer B2B Edition] offers the ability to generate LinkedIn Ad audiences through Account Matched Audiences, and is designed to help you fill empty roles in your buying groups. By defining a set of buying group filters, you can maintain a LinkedIn Matched Audience to target prospects who match your buying group parameters. You can also activate an audience from an account journey from a _Take an action_ node.
+[!DNL Journey Optimizer B2B Edition] offers the ability to generate LinkedIn Ad audiences through Account Matched Audiences, and is designed to help you fill empty roles in your buying groups. By defining a set of buying group filters, you can maintain a LinkedIn Matched Audience to target prospects who match your buying group parameters. You can also activate an audience from an account journey from a [_Take an action_ node](../journeys/action-nodes.md).
 
 This feature leverages Experience Platform Destinations to manage some aspects of the integration. There is a limit of ten dataflows.
 
@@ -85,7 +87,7 @@ The name and description for the LinkedIn account are visible for buying groups 
 
 1. Click **[!UICONTROL Save]**.
 
-## Activate the account for buying groups
+## Activate the account for buying groups (#activate-buying-group)
 
 >[!NOTE]
 >
@@ -143,7 +145,7 @@ Starting with the 2025.10 release, use the _Activate to Destination_ action for 
 
 1. From the node properties on the right, choose the destination.
 
-   * If there are one or more destinations created, you can click **[!UICONTROL Select destination]** to choose an existing destination.
+   * If there are one or more destinations created, click **[!UICONTROL Select destination]** to choose an existing destination.
 
    * If there are no existing destinations, or you want to create a new destination, click **[!UICONTROL Set up destination]**.
 

@@ -33,21 +33,34 @@ Journey Optimizer B2B Edition is built natively on [!DNL Adobe Experience Platfo
 
 Review the [product description](https://helpx.adobe.com/legal/product-descriptions/adobe-journey-optimizer-b2b.html){target="_blank"} for information about entitlements, performance guardrails, and limitations.
 
+## 2026.10 release notes {#rel-2026-10}
+
+**Deployment date**: November 6, 2026
+
+| Type | Item | Description |
+| ---- | ---- | ----------- |
+| Feature | People lists | Use static and dynamic people lists to target profiles by your defined criteria, such as demographic attributes and experience event history. [Learn more](../audiences/people-lists.md) |
+| Feature | Journey node labels | Add labels to journey nodes to identify them on the journey canvas. [Learn more](../journeys/create-publish-journey.md#label-a-node). |
+| Enhancement | Member of Person List filters | Use the _[!UICONTROL Member of Person List]_ filters to include or exclude profiles based on their static or dynamic people list membership. [Learn more](../journeys/split-merge-paths-nodes.md#membership-filtering) |
+| Enhancement | People list journey actions | Add people to or remove people from static people lists through account and person journeys. [Learn more](../journeys/action-nodes.md#people-actions) |
+
+>[!NOTE]
+>These release changes begin on November 6, 2026, with a phased rollout of each feature and enhancement. Release dates for features and enhancements are subject to change.
+
 ## 2026.9 release notes {#rel-2026-9}
 
 **Deployment date**: September 25, 2026
 
 | Type | Item | Description |
 | ---- | ---- | ----------- |
-| Feature | People lists | Static and dynamic people lists are now available so that you can target profiles by your defined criteria, such as demographic attributes and experience event history. |
-| Feature | Service health dashboards | Track operational health of external actions by collecting success/error metrics and providing dashboards for administrators to monitor service performance. |
-| Enhancement | Member of Profile Audience filter | This filter is now available for person journey split path conditions, account journey person split path conditions, and people lists to include or exclude profiles based on their audience membership. |
+| Enhancement | External action health | Administrators can now monitor the performance of external actions on a dashboard that shows request counts, error counts, and error rates. [Learn more](../admin/configure-external-actions.md#monitor-health) |
+| Enhancement | Member of Profile Audience filter | This filter is now available for person journey split path conditions, account journey person split path conditions, and _Listen for an event_ node filters to include or exclude profiles based on their audience membership. [Learn more](../journeys/split-merge-paths-nodes.md#membership-filtering) |
+| Enhancement | Member of Buying Group filter - Is Removed default | In _split path by people_ conditions and _Listen for an event_ node filters, the _[!UICONTROL Is Removed]_ constraint is now selected by default and set to `false` when you add the _[!UICONTROL Member of Buying Group]_ filter. The filter returns only current buying group members unless you change or remove the constraint. [Learn more](../journeys/split-merge-paths-nodes.md#membership-filtering) |
 | Enhancement | Journey re-entry - Person journeys | Support for journey re-entry is now available for person journeys. |
 
 >[!NOTE]
 >
->These release changes begin deployment on September 25, 2026, with a phased rollout of each feature and enhancement. Release dates for features and enhancements are subject to change.
-
+>These release changes begin on September 25, 2026, with a phased rollout of each feature and enhancement. Release dates for features and enhancements are subject to change.
 
 ## 2026.8 release notes {#rel-2026-8}
 
@@ -66,7 +79,7 @@ Review the [product description](https://helpx.adobe.com/legal/product-descripti
 
 >[!NOTE]
 >
->These release changes begin deployment on August 14, 2026, with a phased rollout of each feature and enhancement. Release dates for features and enhancements are subject to change.
+>Deployment for these release changes begins on August 14, 2026, with a phased rollout of each feature and enhancement. Release dates for features and enhancements are subject to change.
 
 ## 2026.6 release notes {#rel-2026-6}
 
@@ -81,34 +94,27 @@ Review the [product description](https://helpx.adobe.com/legal/product-descripti
 
 >[!NOTE]
 >
->These release changes begin deployment on July 10, 2026, with a phased rollout of each feature and enhancement. Release dates for features and enhancements are subject to change.
+>These release changes begin on July 10, 2026, with a phased rollout of each feature and enhancement. Release dates for features and enhancements are subject to change.
 
 ## 2026.5 release notes {#rel-2026-5}
 
 **Deployment date**: May 22, 2026
 
-<!-- Learn more links omitted for 2026.5 items until updated feature documentation is published. -->
-
 | Type | Item | Description |
 | ---- | ---- | ----------- |
 | Feature | Landing pages | Landing pages are available in Journey Optimizer B2B Edition to support journeys and programs _(previously a Beta program feature)_. <ul><li>Administrators can configure landing page subdomains and presets to enable landing page publishing. [Learn more](../admin/configure-channels-landing-pages.md)</li><li>Marketers can create, design, and publish landing pages to support their journeys with personalized web content. [Learn more](../content/landing-pages.md)</li></ul> |
 | Feature | Forms | Journey Optimizer B2B Edition now supports reusable form components to enable data submission from landing pages _(previously a Beta program feature)_. <ul><li>Administrators can configure multiple form presets using different combinations of datasets and streaming connections. [Learn more](../admin/configure-channels-forms.md)</li><li>Marketers can now define reusable form components to capture information from web page visitors. [Learn more](../content/forms.md)</li></ul> |
-| Feature | Member of Account List filter | Use account list membership as an orchestration point in account journeys. Marketers can create account blocklists, priority lists, or any other kind of subset of their audience and provide accounts unique experiences in journeys based on their membership. |
+| Feature | Member of Account List filter | Use account list membership as an orchestration point in account journeys. Marketers can create account blocklists, priority lists, or any other kind of subset of their audience and provide accounts unique experiences in journeys based on their membership. [Learn more](../accounts/account-lists-journeys.md#split-paths-member-of-account-list)|
 | Feature | Experience event history filtering | This feature enables B2B journey orchestration to use historical engagement to drive behavior-based decisions for audience members. [Learn more](../journeys/split-merge-paths-nodes.md#experience-event-history-filtering)  |
 | Feature | Next best path journey nodes | You can optimize split path decisioning for person journeys, refining how audiences are routed across paths before journey activation or at runtime. [Learn more](../journeys/next-best-path-node.md) |
 | Feature | Email performance dashboard | The Email Performance dashboard gives marketers a unified view of email activity across all journeys in Adobe Journey Optimizer B2B Edition. [Learn more](../dashboards/email-performance-dashboard.md) |
-| Enhancement | Audience Agent B2B skills | Audience Agent B2B skills are updated, including AI-powered buying group template creation. Use first-party intent and persona mapping to generate buying group templates, review AI-recommended role-to-persona mappings, and refine templates with natural language before you publish them. [Learn more](../agents/audience-agent-b2b.md) |
+| Enhancement | Audience Agent B2B skills | Audience Agent B2B skills are updated, including AI-powered buying group template creation. Use first-party intent and persona mapping to generate buying group templates, review AI-recommended role-to-persona mappings, and refine templates with natural language before you publish them. [Learn more](../agents/audience-skills-b2b.md) |
 | Enhancement | Journeys overview dashboard - Person journeys | Person journeys (Beta) now include an _[!UICONTROL Overview]_ tab with the same analytics as account journeys, including journey completion rate distribution, journeys by engagement type, and drill-through and export actions. [Learn more](../dashboards/journeys-dashboard.md) |
 | Enhancement | Support for AEP relational datasets | New relational datasets now appear in your AEP sandbox, alongside existing datasets. |
 
 >[!NOTE]
 >
->These release changes begin deployment on May 22, 2026, with a phased rollout of each feature and enhancement. Release dates for features and enhancements are subject to change.
-
-<!--
- wait for later release
-| Enhancement | Activate to destinations - Reusable audiences | You can now reuse virtual audiences in _Activate to destination_ journey actions within the same journey and remove accounts from virtual audiences. |
--->
+>These release changes begin on May 22, 2026, with a phased rollout of each feature and enhancement. Release dates for features and enhancements are subject to change.
 
 ## 2026.3 release notes {#rel-2026-3}
 
@@ -127,7 +133,7 @@ Review the [product description](https://helpx.adobe.com/legal/product-descripti
 
 >[!NOTE]
 >
->These release changes begin deployment on March 27, 2026, with a phased rollout of each feature and enhancement. Release dates for features and enhancements are subject to change.
+>These release changes begin on March 27, 2026, with a phased rollout of each feature and enhancement. Release dates for features and enhancements are subject to change.
 
 
 ## 2026.2 release notes {#rel-2026-2}
@@ -143,7 +149,7 @@ Review the [product description](https://helpx.adobe.com/legal/product-descripti
 
 >[!NOTE]
 >
->These release changes begin deployment on February 20, 2026, with a phased rollout of each feature and enhancement. Release dates for features and enhancements are subject to change.
+>These release changes begin on February 20, 2026, with a phased rollout of each feature and enhancement. Release dates for features and enhancements are subject to change.
 
 ## 2026.1 release notes {#rel-2026-1}
 
@@ -159,7 +165,7 @@ Review the [product description](https://helpx.adobe.com/legal/product-descripti
 
 >[!NOTE]
 >
->These release changes begin deployment on February 3, 2026, with a phased rollout of each feature. Release dates for features and enhancements are subject to change.
+>These release changes begin on February 3, 2026, with a phased rollout of each feature. Release dates for features and enhancements are subject to change.
 
 ## Agentic-AI capabilities {#rel-agents}
 
@@ -167,9 +173,9 @@ The following agentic AI capabilities are now available for Journey Optimizer B2
 
 | Agent | Update | Description |
 | ----- | ------ | ----------- |
-| Journey Build Agent | New and updated | The Journey Build Agent analyzes, ideates, and co-creates journeys in real time, enabling marketers to launch faster, improve engagement, and drive higher conversion rates. [Learn more](../agents/journey-agent.md) |
-| Audience Agent | New | The Audience Agent automatically identifies and builds buying groups using structured and unstructured data. It helps marketers to target the right people faster and more accurately. [Learn more](../agents/audience-agent-b2b.md) |
-| Sales Qualifier | New | The Sales Qualifier is an AI-driven add-on application to Adobe Journey Optimizer B2B Edition that contains the Account Qualification Agent and is designed to streamline workflows for Business Development Representatives (BDRs). It automates prospect qualification, outreach, and buyer engagement workflows across channels. [Learn more](https://experienceleague.adobe.com/en/docs/sales-qualifier/using/home){target="_blank"} |
+| Journey Build Agent | New and updated | The Journey Build Agent analyzes, ideates, and co-creates journeys in real time, enabling marketers to launch faster, improve engagement, and drive higher conversion rates. [Learn more](../agents/journey-skills.md) |
+| Audience Agent | New | The Audience Agent automatically identifies and builds buying groups using structured and unstructured data. It helps marketers to target the right people faster and more accurately. [Learn more](../agents/audience-skills-b2b.md) |
+| [!DNL Marketo Qualifier] | New | [!DNL Adobe Marketo Qualifier] is an AI-driven application that integrates with [!DNL Journey Optimizer B2B Edition]. It implements the Account Qualification Agent and is designed to streamline workflows for Business Development Representatives (BDRs). It automates prospect qualification, outreach, and buyer engagement workflows across channels. [Learn more](https://experienceleague.adobe.com/en/docs/marketo-qualifier/using/home){target="_blank"} |
 
 ## 2025.10 release notes {#rel-2025-10}
 
@@ -191,7 +197,7 @@ The following agentic AI capabilities are now available for Journey Optimizer B2
 
 >[!NOTE]
 >
->These release changes begin deployment on October 31, 2025, with a phased rollout of each feature. Release dates for features and enhancements are subject to change.
+>These release changes begin on October 31, 2025, with a phased rollout of each feature. Release dates for features and enhancements are subject to change.
 
 ### Updated architecture
 
@@ -205,7 +211,7 @@ This implementation provides multiple benefits:
 
 * **Easily unify and scale your data**: The updated platform supports complex data models, including custom objects, buying groups, and account events. 
 * **Connect multiple Adobe Marketo Engage instances**: Manage and unify data from several Adobe Marketo Engage environments in one place. 
-* **Keep your data safe**: Advanced privacy and security features help protect your customer information.  
+* **Protect your data**: Advanced privacy and security features help protect your customer information.  
 * **Designed for long-term scalability**: This update prepares your organization for ongoing improvements and innovation.
 
 >[!NOTE]
@@ -237,7 +243,7 @@ This release includes the following new capabilities and enhancements:
 
 >[!NOTE]
 >
->These release changes begin deployment on September 30, 2025, with a phased rollout of each feature. Release dates for features and enhancements are subject to change.
+>These release changes begin on September 30, 2025, with a phased rollout of each feature. Release dates for features and enhancements are subject to change.
 
 ## 2025.8 release notes {#rel-2025-8}
 
