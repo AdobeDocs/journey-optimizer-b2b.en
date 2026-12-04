@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 727 112" role="img">
+  <title>Opt-in through Marketo Engage</title>
+  <desc>Three-step flow. A person opts back in through a Marketo Engage web form or a CRM update, the source connection updates the Experience Platform profile to opted in, and the person is eligible to receive email from Journey Optimizer B2B Edition again.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#505050"/>
+    </marker>
+    <style>
+      text { font-family: adobe-clean, 'Adobe Clean', 'Source Sans Pro', 'Helvetica Neue', Arial, sans-serif; fill: #2C2C2C; }
+      .hd { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .bd { font-size: 12px; }
+      .num { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+  </defs>
+  <rect x="20" y="6" width="205" height="100" rx="8" fill="#F0F0FD" stroke="#4B4ECF" stroke-width="1.5"/>
+  <path d="M20 36V14a8 8 0 0 1 8-8H217a8 8 0 0 1 8 8V36z" fill="#4B4ECF"/>
+  <circle cx="38" cy="21.0" r="9" fill="#FFFFFF"/>
+  <text x="38" y="21.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px;font-weight:700;fill:#4B4ECF">1</text>
+  <text class="hd" x="54" y="21.0" dominant-baseline="central" style="font-size:12px">Production Marketo Engage</text>
+  <text class="bd" x="122.5" y="58" text-anchor="middle">Person opts back in through</text>
+  <text class="bd" x="122.5" y="76" text-anchor="middle">a web form, or a salesperson</text>
+  <text class="bd" x="122.5" y="94" text-anchor="middle">updates the CRM record</text>
+  <line x1="229" y1="56.0" x2="258" y2="56.0" stroke="#505050" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="261" y="6" width="205" height="100" rx="8" fill="#EDF4FD" stroke="#0D66D0" stroke-width="1.5"/>
+  <path d="M261 36V14a8 8 0 0 1 8-8H458a8 8 0 0 1 8 8V36z" fill="#0D66D0"/>
+  <circle cx="279" cy="21.0" r="9" fill="#FFFFFF"/>
+  <text x="279" y="21.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px;font-weight:700;fill:#0D66D0">2</text>
+  <text class="hd" x="295" y="21.0" dominant-baseline="central" style="font-size:12px">Experience Platform</text>
+  <text class="bd" x="363.5" y="58" text-anchor="middle">Source connection updates</text>
+  <text class="bd" x="363.5" y="76" text-anchor="middle">the profile to opted in</text>
+  <line x1="470" y1="56.0" x2="499" y2="56.0" stroke="#505050" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="502" y="6" width="205" height="100" rx="8" fill="#FFF3F2" stroke="#D31510" stroke-width="1.5"/>
+  <path d="M502 36V14a8 8 0 0 1 8-8H699a8 8 0 0 1 8 8V36z" fill="#D31510"/>
+  <circle cx="520" cy="21.0" r="9" fill="#FFFFFF"/>
+  <text x="520" y="21.0" text-anchor="middle" dominant-baseline="central" style="font-size:12px;font-weight:700;fill:#D31510">3</text>
+  <text class="hd" x="536" y="21.0" dominant-baseline="central" style="font-size:11px">Journey Optimizer B2B Edition</text>
+  <text class="bd" x="604.5" y="58" text-anchor="middle">Person is eligible to</text>
+  <text class="bd" x="604.5" y="76" text-anchor="middle">receive email again</text>
+</svg>

@@ -42,6 +42,13 @@ Adobe Journey Optimizer B2B Edition reads per-person consent preferences stored 
 
 The following sections describe how Journey Optimizer B2B Edition evaluates consent at message send time for each supported channel.
 
+>[!NOTE]
+>
+>Journey Optimizer B2B Edition does not currently support the following consent-related features:
+>
+>* AEP Consent Policies
+>* Marketing Preferred attributes (`consents.marketing.preferred`)
+
 ## Email {#email}
 
 Journey Optimizer B2B Edition evaluates the following XDM attribute for email consent when sending messages on the [email channel](../admin/configure-channels-emails.md):
@@ -54,6 +61,7 @@ Consider the following for email consent:
 
 * Persons who opted out globally from email can receive emails marked as operational.
 * Subscription-level preferences are not supported.
+* If you also use a production Marketo Engage instance, see [Align email opt-outs with Marketo Engage](./opt-out-alignment.md).
 
 To review unsubscribe activity for sent email, see the [Email performance report](../dashboards/email-performance-dashboard.md).
 
@@ -88,10 +96,3 @@ Consider the following for WhatsApp consent:
 * If the global WhatsApp attribute value (`consents.marketing.whatsApp.val`) is present, it is used for consent evaluation.
 * If the global attribute value is not present but a sender-specific entry is present, the sender-specific entry is used for consent evaluation.
 * If no value is present for either attribute, the person is treated as opted out.
-
-## Not supported {#not-supported}
-
-The following consent-related features are not currently supported in Journey Optimizer B2B Edition:
-
-* AEP Consent Policies
-* Marketing Preferred attributes (`consents.marketing.preferred`)

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1000 310" role="img">
+  <title>How opt-outs flow between the systems</title>
+  <desc>Experience Platform is in the center as the source of truth. Journey Optimizer B2B Edition syncs with it in the background, about every 4 hours to Experience Platform and about every 24 hours back. Option 1 sends a journey action directly from Journey Optimizer B2B Edition to the production Marketo Engage instance. Option 2 activates an audience from Experience Platform to Marketo Engage. Option 3 streams Marketo Engage data into Experience Platform through a source connection.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1 1L9 5L1 9z" fill="#505050"/>
+    </marker>
+    <marker id="arrowAjo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#D31510"/></marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#107C75"/></marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#0D66D0"/></marker>
+    <style>
+      text { font-family: adobe-clean, 'Adobe Clean', 'Source Sans Pro', 'Helvetica Neue', Arial, sans-serif; fill: #2C2C2C; }
+      .hd { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .bd { font-size: 12px; }
+      .num { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+  </defs>
+  <rect x="20" y="60" width="210" height="90" rx="10" fill="#FFF3F2" stroke="#D31510" stroke-width="2"/>
+  <text x="125" y="90" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#D31510;">Journey Optimizer</text>
+  <text x="125" y="107" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#D31510;">B2B Edition</text>
+  <text x="125" y="131" text-anchor="middle" style="font-size:11px;fill:#2C2C2C;">Sends email · captures unsubscribes</text>
+  <rect x="20" y="200" width="210" height="90" rx="10" fill="#F4F4F4" stroke="#6E6E6E" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="125" y="226" text-anchor="middle" style="font-size:13px;font-weight:700;fill:#505050;">Provisioned Marketo Engage</text>
+  <text x="125" y="243" text-anchor="middle" style="font-size:12px;fill:#505050;">instance (background engine)</text>
+  <text x="125" y="268" text-anchor="middle" style="font-size:11px;fill:#505050;font-style:italic;">Not customer-facing</text>
+  <line x1="125" y1="150" x2="125" y2="200" stroke="#6E6E6E" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="390" y="110" width="220" height="130" rx="10" fill="#EDF4FD" stroke="#0D66D0" stroke-width="2"/>
+  <text x="500" y="148" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#0D66D0;">Experience Platform</text>
+  <text x="500" y="165" text-anchor="middle" style="font-size:12px;fill:#0D66D0;">(Real-Time CDP)</text>
+  <text x="500" y="192" text-anchor="middle" style="font-size:11px;fill:#2C2C2C;">Source of truth · profile store</text>
+  <text x="500" y="210" text-anchor="middle" style="font-size:11px;fill:#2C2C2C;font-style:italic;">Shared consent attribute</text>
+  <rect x="770" y="110" width="210" height="130" rx="10" fill="#F0F0FD" stroke="#4B4ECF" stroke-width="2"/>
+  <text x="875" y="148" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#4B4ECF;">Production</text>
+  <text x="875" y="165" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#4B4ECF;">Marketo Engage</text>
+  <text x="875" y="192" text-anchor="middle" style="font-size:11px;fill:#2C2C2C;">Your primary instance</text>
+  <text x="875" y="210" text-anchor="middle" style="font-size:11px;fill:#2C2C2C;font-style:italic;">(optional)</text>
+  <line x1="234" y1="130" x2="386" y2="130" stroke="#505050" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="310" y="120" text-anchor="middle" style="font-size:11px;fill:#505050;">To Platform · ~4 hrs</text>
+  <line x1="386" y1="170" x2="234" y2="170" stroke="#505050" stroke-width="2" opacity="0.6" marker-end="url(#arrow)"/>
+  <text x="310" y="190" text-anchor="middle" style="font-size:11px;fill:#505050;">To B2B Edition · ~24 hrs</text>
+  <text x="310" y="214" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#505050;">Background sync</text>
+  <line x1="766" y1="150" x2="614" y2="150" stroke="#0D66D0" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <text x="690" y="126" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#0D66D0;">Option 3</text>
+  <text x="690" y="139" text-anchor="middle" style="font-size:11px;fill:#0D66D0;">Source connection</text>
+  <line x1="614" y1="200" x2="766" y2="200" stroke="#107C75" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#arrowTeal)"/>
+  <text x="690" y="222" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#107C75;">Option 2</text>
+  <text x="690" y="235" text-anchor="middle" style="font-size:11px;fill:#107C75;">Audience activation</text>
+  <path d="M125 56C125 -12 875 -12 875 106" fill="none" stroke="#D31510" stroke-width="2.5" stroke-dasharray="2 5" stroke-linecap="round" marker-end="url(#arrowAjo)"/>
+  <text x="500" y="36" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#D31510;">Option 1 · Journey action to the production instance</text>
+</svg>
