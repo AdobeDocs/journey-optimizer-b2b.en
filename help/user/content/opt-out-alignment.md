@@ -55,14 +55,16 @@ All sources update a single consent attribute (opt-in or opt-out) on the [!DNL E
 
 | System | Field | Values |
 | --- | --- | --- |
-| [!DNL Experience Platform] (source of truth for [!DNL Journey Optimizer B2B Edition]) | `consents.marketing.email.val` | `y` / `n` |
+| [!DNL Experience Platform] (source of truth for [!DNL Journey Optimizer B2B Edition]) | `consents.marketing.email.val` | `n` (opted out), or no value |
 | [!DNL Marketo Engage] | `unsubscribed` | `TRUE` / `FALSE` |
+
+The [!DNL Marketo Engage] source connection maps `unsubscribed` to `consents.marketing.email.val`. `TRUE` becomes `n`. `FALSE` results in no value, which [!DNL Journey Optimizer B2B Edition] treats as opted in.
 
 >[!CAUTION]
 >
->The fields use different value formats and meanings. For example, in [!DNL Marketo Engage] `unsubscribed = TRUE` means the person opted out, while in [!DNL Experience Platform] `val = y` means the person opted in. Map the values carefully.
+>The fields use different value formats and meanings. For example, in [!DNL Marketo Engage] `unsubscribed = TRUE` means the person opted out, while in [!DNL Experience Platform] `val = n` means the person opted out. Map the values carefully.
 >
->Because [!DNL Journey Optimizer B2B Edition] and [!DNL Marketo Engage] write to the same consent attribute, syncing on the attribute alone can cause the last update to overwrite earlier ones and create feedback loops. The options below avoid this by syncing from the unsubscribe event or from a single origin.
+>Because [!DNL Journey Optimizer B2B Edition] and [!DNL Marketo Engage] write to the same consent attribute, syncing on the attribute alone can cause the last update to overwrite earlier ones and create feedback loops. The following options avoid this by syncing from the unsubscribe event or from a single origin.
 
 ## Synchronization schedule {#align-sync-schedule}
 
@@ -148,18 +150,18 @@ The unsubscribe also reaches [!DNL Experience Platform] directly through the bac
 
 ### Option 3: [!DNL Marketo Engage] unsubscribe page {#align-option-marketo-page}
 
-Instead of using a [!DNL Journey Optimizer B2B Edition] unsubscribe page, use the [!DNL Marketo Engage] unsubscribe page in your production instance. Because [!DNL Experience Platform] is the primary data source for [!DNL Journey Optimizer B2B Edition], a [!DNL Marketo Engage] unsubscribe flows into [!DNL Experience Platform] through the source connection and is enforced in [!DNL Journey Optimizer B2B Edition].
+Instead of using a [!DNL Journey Optimizer B2B Edition] unsubscribe page, use the [!DNL Marketo Engage] unsubscribe page in your production instance. When a person unsubscribes, [!DNL Marketo Engage] sets the person's `unsubscribed` field to `TRUE`. The [!DNL Marketo Engage] source connection syncs the person record to [!DNL Experience Platform] and maps the field to the consent attribute. The background synchronization then passes the change to [!DNL Journey Optimizer B2B Edition].
 
 ![[!DNL Marketo Engage] unsubscribes update [!DNL Experience Platform] profiles to suppress journey emails.](./assets/opt-out-option-3-marketo-unsubscribe-page.svg){width="800" zoomable="yes"}
 
 **Data flow:**
 
-1. A person unsubscribes through the [!DNL Marketo Engage] unsubscribe page (or through a web form or CRM update).
-1. The [!DNL Marketo Engage] source connection sends an "unsubscribe from email" event to [!DNL Experience Platform].
-1. Batch segmentation updates the [!DNL Experience Platform] profile.
+1. A person unsubscribes through the [!DNL Marketo Engage] unsubscribe page (or through a web form or CRM update). [!DNL Marketo Engage] sets `unsubscribed` to `TRUE` on the person record.
+1. The [!DNL Marketo Engage] source connection syncs the person record to [!DNL Experience Platform] and maps `unsubscribed` to `consents.marketing.email.val` (set to `n`).
+1. The background synchronization passes the updated consent attribute from [!DNL Experience Platform] to [!DNL Journey Optimizer B2B Edition].
 1. The person is suppressed in [!DNL Journey Optimizer B2B Edition].
 
-**Latency:** About 24 hours. This includes [!DNL Marketo Engage] to [!DNL Experience Platform] (about 15 minutes) and [!DNL Experience Platform] to [!DNL Journey Optimizer B2B Edition] (about 24 hours, after batch segmentation).
+**Latency:** About 24 hours. This includes [!DNL Marketo Engage] to [!DNL Experience Platform] (about 15 minutes) and [!DNL Experience Platform] to [!DNL Journey Optimizer B2B Edition] (about 24 hours).
 
 **What you set up:** The existing [!DNL Marketo Engage] unsubscribe options (email, web form, or CRM) and the existing [!DNL Marketo Engage] source connection in [!DNL Experience Platform].
 
@@ -171,7 +173,7 @@ Instead of using a [!DNL Journey Optimizer B2B Edition] unsubscribe page, use th
 **Considerations:**
 
 * Unsubscribes that occur on the [!DNL Marketo Engage] unsubscribe page are not included in [!DNL Journey Optimizer B2B Edition] email reports.
-* Enforcement in [!DNL Journey Optimizer B2B Edition] takes about 24 hours, after batch segmentation.
+* Enforcement in [!DNL Journey Optimizer B2B Edition] takes about 24 hours, because of the background synchronization from [!DNL Experience Platform].
 
 ## Opt-in recommendation {#align-opt-in}
 
@@ -180,7 +182,7 @@ Keep opt-in on the [!DNL Marketo Engage] route. Re-consent originates in [!DNL M
 ![[!DNL Marketo Engage] opt-ins update [!DNL Experience Platform] profiles to restore eligibility for journey emails.](./assets/opt-in-marketo-route.svg){width="700" zoomable="yes"}
 
 1. A person opts back in through a [!DNL Marketo Engage] web form, or a sales representative updates the record in the CRM.
-1. The [!DNL Marketo Engage] source connection updates the [!DNL Experience Platform] profile to opted in.
+1. The [!DNL Marketo Engage] source connection syncs the person record to [!DNL Experience Platform]. With `unsubscribed` set to `FALSE`, the consent attribute is cleared, and the person is treated as opted in.
 1. The person is eligible to receive email from [!DNL Journey Optimizer B2B Edition] again.
 
 This route reuses existing setup, keeps a single origin for re-consent, and avoids writing the shared consent attribute from multiple systems, which is where overwrite and feedback-loop risks occur. If you use Option 2, also use the audience's time-based criterion so that people who opt back in drop out of the unsubscribe audience.
