@@ -51,6 +51,25 @@ Administrators who understand XDM and collaborate with data engineers or B2B cus
 
    * Use the **[!UICONTROL Events]** tab to [select specific AEP Experience Events and their associated fields](./configure-aep-events.md) to use for journey event nodes.
 
+## Supported field types and limits {#field-types-limits}
+
+[!DNL Journey Optimizer B2B Edition] maps each XDM field that you select to a compatible field type. The target type can have a tighter limit than the XDM schema. For example, an XDM string field has no default length limit, but [!DNL Journey Optimizer B2B Edition] limits string values to 255 or 2,000 characters.
+
+The following table lists the supported XDM types and the limits that apply to their values:
+
+| XDM type | Journey Optimizer B2B Edition type | Limit |
+| --- | --- | --- |
+| String | String | 255 characters for [default XDM fields](./field-mapping.md). 2,000 characters for other managed fields. |
+| Number (double) | Float | Decimal values might be rounded. |
+| Integer, long, short, byte | Integer | -2,147,483,648 to 2,147,483,647 |
+| Boolean | Boolean | `true` or `false` |
+| Date | Date | Year 1000 through 9999 |
+| DateTime | DateTime | Year 1000 through 9999 |
+
+Object, map, and array types are not supported. Enum fields use the limit of their underlying type. For example, a string enum field uses the string limit.
+
+Make sure that your source data stays within these limits. Depending on the record type, values that exceed a limit are truncated or are not synced.
+
 ## Field selections
 
 >[!IMPORTANT]
@@ -59,6 +78,7 @@ Administrators who understand XDM and collaborate with data engineers or B2B cus
 
 Use the following guideline for making field selections:
 
+* Select only fields with [supported field types](#field-types-limits), and make sure that their values stay within the limits for each type.
 * You can add new fields only after a schema is being used in a journey.
 * Deleting, renaming, or changing field types can cause journey functionality issues. Exercise caution when manipulating schemas.
 * Do not rename or delete schemas or modify keys in relational schemas.

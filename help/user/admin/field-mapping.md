@@ -25,7 +25,7 @@ TQID: https://experienceleague.adobe.com/7GJOfL-V3OmCfzdgBIMFSxxLgwpw2Yuk0iBbmMo
 ---
 # Default XDM fields
 
-Account audience data is stored as attributes in both XDM Business Account and XDM Business Person classes. The data is periodically synchronized between Adobe Experience Platform and Journey Optimizer B2B Edition. The following sections list the default sets of attributes.
+Account audience data is stored as attributes in both XDM Business Account and XDM Business Person classes. The data is periodically synchronized between Adobe Experience Platform and Journey Optimizer B2B Edition. The following sections list the default sets of attributes. For the data types and value limits that apply to these and other managed fields, see [Supported field types and limits](./xdm-field-management.md#field-types-limits).
 
 >[!TIP]
 >
