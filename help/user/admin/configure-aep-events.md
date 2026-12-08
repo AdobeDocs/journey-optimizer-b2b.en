@@ -65,7 +65,7 @@ As you select events to meet your organizational goals, consider the following:
 
 >[!NOTE]
 >
->When selecting XDM fields for _[!UICONTROL Standard]_, _[!UICONTROL Relational]_, or _[!UICONTROL Events]_, only basic data types are supported (string, integer, double, and Boolean). Arrays and objects are not allowed.
+>When selecting XDM fields for _[!UICONTROL Standard]_, _[!UICONTROL Relational]_, or _[!UICONTROL Events]_, only scalar data types are supported. Arrays, maps, and objects are not allowed. For the supported data types and their value limits, see [Supported field types and limits](./xdm-field-management.md#field-types-limits).
 
 >[!ENDSHADEBOX]
 
