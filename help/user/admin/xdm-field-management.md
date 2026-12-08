@@ -68,7 +68,7 @@ The following table lists the supported XDM types and the limits that apply to t
 
 Object, map, and array types are not supported. Enum fields use the limit of their underlying type. For example, a string enum field uses the string limit.
 
-Make sure that your source data stays within these limits. Depending on the record type, values that exceed a limit are truncated or are not synced.
+For person custom string attributes, values over 2,000 characters are trimmed. Account and opportunity sync reject over-limit values with error 610.
 
 ## Field selections
 
